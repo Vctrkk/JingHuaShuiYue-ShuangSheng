@@ -1,0 +1,2 @@
+# JingHuaShuiYue-ShuangSheng
+歌曲镜花水月的唱谱，拥有两个声部，通过声道差分的方法进行了提取后扒谱而成。差分提取程序由claude套皮的deepseek完成.
