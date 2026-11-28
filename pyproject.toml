@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jhsy-div"
+version = "0.1.0"
+description = "镜花水月 · 左右声道差分分离试听工具"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "sounddevice>=0.4.6",
+    "soundfile>=0.12.1",
+]
+
+# 可选：安装后可直接用 `div` 命令启动（与 python div.py 等价）
+[project.scripts]
+div = "div:main"
+
+[tool.setuptools]
+py-modules = ["div"]
